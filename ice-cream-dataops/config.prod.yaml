@@ -1,6 +1,6 @@
 environment:
   name: prod # prod, staging, dev, test, qa
-  project: cdf-bootcamp-53- # ex. cdf-bootcamp-01-prod
+  project: cdf-bootcamp-53-prod # ex. cdf-bootcamp-01-prod
   validation-type: prod # prod, staging, dev, prod, qa
   selected:
     - modules/bootcamp/data_foundation
